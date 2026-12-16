@@ -1,0 +1,41 @@
+frontend:
+  replicaCount: 1
+
+  image:
+    repository: sushant018/ecommerce-frontend
+    tag: v1
+    pullPolicy: IfNotPresent
+
+  service:
+    type: ClusterIP
+    port: 80
+
+backend:
+  replicaCount: 1
+
+  image:
+    repository: sushant018/ecommerce-backend
+    tag: v1
+    pullPolicy: IfNotPresent
+
+  service:
+    type: ClusterIP
+    port: 5000
+
+mongodb:
+  image:
+    repository: mongo
+    tag: "8.0"
+
+  service:
+    port: 27017
+
+  database: ecommerce
+
+  persistence:
+    storageClass: local-path
+    size: 5Gi
+
+ingress:
+  enabled: true
+  className: traefik
