@@ -1,4 +1,4 @@
-#  Three-Tier E-commerce Application — End-to-End DevOps Project
+#  Three-Tier E-commerce Application - End-to-End DevOps Project
 
 ## 📌 Project Overview
 
