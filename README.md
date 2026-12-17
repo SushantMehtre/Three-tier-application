@@ -1,4 +1,4 @@
-# 🚀 Three-Tier E-commerce Application — End-to-End DevOps Project
+#  Three-Tier E-commerce Application — End-to-End DevOps Project
 
 ## 📌 Project Overview
 
@@ -287,7 +287,7 @@ curl -fsS http://localhost/api/items
 - Least-privilege Kubernetes RBAC.
 - Highly available Kubernetes infrastructure.
 
-##  Author
+##   Author
 
 **Sushant Mehtre**
 
